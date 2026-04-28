@@ -1,0 +1,13 @@
+name=Venice GeoIntel
+description=Geospatial intelligence dashboard — weather, satellites, earthquakes, and GPU-powered analysis for the Most Serene Republic
+version=1.0.0
+qgisMinimumVersion=4.0
+author=Quark & verzo
+email=
+icon=icon.png
+tags=geospatial,intelligence,weather,satellites,nasa,gpu
+homepage=
+tracker=
+repository=
+experimental=False
+hasProcessingProvider=False
